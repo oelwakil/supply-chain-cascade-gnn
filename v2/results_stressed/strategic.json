@@ -1,0 +1,191 @@
+{
+ "seed0": {
+  "base": {
+   "mean": {
+    "rei": 0.06004597286268262,
+    "spill": 0.00020464996259471436,
+    "fails": 0.07
+   },
+   "total_failures": 84.0,
+   "share_nodes_causing_failures": 0.03666666666666667
+  },
+  "priority": {
+   "mean": {
+    "rei": 0.059899692917555876,
+    "spill": 0.00020875451799719441,
+    "fails": 0.085
+   },
+   "total_failures": 102.0,
+   "share_nodes_causing_failures": 0.041666666666666664,
+   "rank_spearman_vs_base": {
+    "rei": 0.9876121650051203,
+    "spill": 0.998818596401803
+   }
+  },
+  "concessions": {
+   "mean": {
+    "rei": 0.06002042033772741,
+    "spill": 0.00020444608458845243,
+    "fails": 0.06416666666666666
+   },
+   "total_failures": 77.0,
+   "share_nodes_causing_failures": 0.035,
+   "rank_spearman_vs_base": {
+    "rei": 0.9999999832390938,
+    "spill": 0.9988937700651181
+   }
+  },
+  "pricing": {
+   "mean": {
+    "rei": 0.06004700677866891,
+    "spill": 0.00020465446655650396,
+    "fails": 0.0725
+   },
+   "total_failures": 87.0,
+   "share_nodes_causing_failures": 0.03666666666666667,
+   "rank_spearman_vs_base": {
+    "rei": 0.9999999999999999,
+    "spill": 1.0
+   }
+  },
+  "all_strategic": {
+   "mean": {
+    "rei": 0.05988332374687405,
+    "spill": 0.00020845558046009773,
+    "fails": 0.07583333333333334
+   },
+   "total_failures": 91.0,
+   "share_nodes_causing_failures": 0.04083333333333333,
+   "rank_spearman_vs_base": {
+    "rei": 0.9876121650051203,
+    "spill": 0.9977038664610184
+   }
+  }
+ },
+ "seed1": {
+  "base": {
+   "mean": {
+    "rei": 0.05834123478238554,
+    "spill": 0.00020474936211080185,
+    "fails": 0.0625
+   },
+   "total_failures": 75.0,
+   "share_nodes_causing_failures": 0.03916666666666667
+  },
+  "priority": {
+   "mean": {
+    "rei": 0.05976456904145101,
+    "spill": 0.0002084020285023538,
+    "fails": 0.0725
+   },
+   "total_failures": 87.0,
+   "share_nodes_causing_failures": 0.045,
+   "rank_spearman_vs_base": {
+    "rei": 0.9882569605719954,
+    "spill": 0.9979994361107195
+   }
+  },
+  "concessions": {
+   "mean": {
+    "rei": 0.05827588637307859,
+    "spill": 0.00020297272822796688,
+    "fails": 0.04416666666666667
+   },
+   "total_failures": 53.0,
+   "share_nodes_causing_failures": 0.029166666666666667,
+   "rank_spearman_vs_base": {
+    "rei": 0.9977566561106403,
+    "spill": 0.9989045825726267
+   }
+  },
+  "pricing": {
+   "mean": {
+    "rei": 0.05834123478238554,
+    "spill": 0.00020474969178313222,
+    "fails": 0.06333333333333334
+   },
+   "total_failures": 76.0,
+   "share_nodes_causing_failures": 0.04,
+   "rank_spearman_vs_base": {
+    "rei": 0.9999999999999999,
+    "spill": 1.0
+   }
+  },
+  "all_strategic": {
+   "mean": {
+    "rei": 0.059715045915679096,
+    "spill": 0.00020655134430483556,
+    "fails": 0.05416666666666667
+   },
+   "total_failures": 65.0,
+   "share_nodes_causing_failures": 0.035,
+   "rank_spearman_vs_base": {
+    "rei": 0.9860056154394664,
+    "spill": 0.997106921602029
+   }
+  }
+ },
+ "seed2": {
+  "base": {
+   "mean": {
+    "rei": 0.06893613306690895,
+    "spill": 0.00022909690851286962,
+    "fails": 0.045
+   },
+   "total_failures": 54.0,
+   "share_nodes_causing_failures": 0.034166666666666665
+  },
+  "priority": {
+   "mean": {
+    "rei": 0.07070419646578356,
+    "spill": 0.00023684369498631793,
+    "fails": 0.055
+   },
+   "total_failures": 66.0,
+   "share_nodes_causing_failures": 0.04,
+   "rank_spearman_vs_base": {
+    "rei": 0.980154350416479,
+    "spill": 0.9980879500610764
+   }
+  },
+  "concessions": {
+   "mean": {
+    "rei": 0.0683906298963351,
+    "spill": 0.00022813662368153373,
+    "fails": 0.043333333333333335
+   },
+   "total_failures": 52.0,
+   "share_nodes_causing_failures": 0.0325,
+   "rank_spearman_vs_base": {
+    "rei": 0.9999925247537353,
+    "spill": 0.9990354854413094
+   }
+  },
+  "pricing": {
+   "mean": {
+    "rei": 0.06893613306690895,
+    "spill": 0.00022909654896028045,
+    "fails": 0.045
+   },
+   "total_failures": 54.0,
+   "share_nodes_causing_failures": 0.034166666666666665,
+   "rank_spearman_vs_base": {
+    "rei": 1.0,
+    "spill": 1.0
+   }
+  },
+  "all_strategic": {
+   "mean": {
+    "rei": 0.07018374383545684,
+    "spill": 0.00023579246938829957,
+    "fails": 0.05333333333333334
+   },
+   "total_failures": 64.0,
+   "share_nodes_causing_failures": 0.03833333333333333,
+   "rank_spearman_vs_base": {
+    "rei": 0.9801470756393461,
+    "spill": 0.9971291716174804
+   }
+  }
+ }
+}

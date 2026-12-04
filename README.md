@@ -1,5 +1,7 @@
 # Supply Chain Cascade Testbed: Graph Neural Networks vs. Direct-Exposure Baselines
 
+> **New: [v2](v2/README.md)** adds what this version left out. Damage now flows upstream as well as downstream, firms can go bankrupt (calibrated to measured contagion), suppliers behave strategically, and every firm gets a time-to-recover / time-to-survive stress test. v2 is also checked on real supply chains from 24 companies (Willems 2008). Some v1 conclusions change; v2 supersedes them.
+
 A synthetic experiment that asks one question: **when a shock hits a multi-tier supply network, can a graph neural network predict which entities lose capacity, including entities several tiers downstream, better than scoring approaches that only look at direct exposure?**
 
 Everything here is synthetic. There is no real trade, company, or government data. The results show that the approach can learn cascade structure and generalize to an unseen network. They do not show how well it would perform on real supply chains.

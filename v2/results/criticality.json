@@ -1,0 +1,2402 @@
+{
+ "seed0": {
+  "measures": {
+   "out_degree": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.20143981706859185,
+      "top_overlap": 0.2,
+      "impact_captured": 0.33715125734494206
+     },
+     "all": {
+      "spearman": -0.1513211370800964,
+      "top_overlap": 0.13333333333333333,
+      "impact_captured": 0.1925330970114819
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.46009555704375205,
+      "top_overlap": 0.36363636363636365,
+      "impact_captured": 0.5329054769401239
+     },
+     "all": {
+      "spearman": 0.2664308398066946,
+      "top_overlap": 0.31666666666666665,
+      "impact_captured": 0.5371143940435327
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.32181875582079605,
+      "top_overlap": 0.14545454545454545,
+      "impact_captured": 0.4307427967221782
+     },
+     "all": {
+      "spearman": -0.04843017570704975,
+      "top_overlap": 0.0,
+      "impact_captured": 0.4127777777777778
+     }
+    }
+   },
+   "in_degree": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.046422302247471105,
+      "top_overlap": 0.03636363636363636,
+      "impact_captured": 0.02101012332799515
+     },
+     "all": {
+      "spearman": 0.15727079586019946,
+      "top_overlap": 0.11666666666666667,
+      "impact_captured": 0.12172299695994954
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.14150292240395757,
+      "top_overlap": 0.0,
+      "impact_captured": 0.02519009883199023
+     },
+     "all": {
+      "spearman": 0.17434928180944756,
+      "top_overlap": 0.016666666666666666,
+      "impact_captured": 0.056197538999938054
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.04884184841537137,
+      "top_overlap": 0.10909090909090909,
+      "impact_captured": 0.19878403383558021
+     },
+     "all": {
+      "spearman": 0.16190018581727086,
+      "top_overlap": 0.18333333333333332,
+      "impact_captured": 0.47444444444444445
+     }
+    }
+   },
+   "downstream_reach": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.0964484194495702,
+      "top_overlap": 0.10909090909090909,
+      "impact_captured": 0.1379866449728304
+     },
+     "all": {
+      "spearman": -0.20634489205747394,
+      "top_overlap": 0.05,
+      "impact_captured": 0.0787984488388307
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.3317723189133975,
+      "top_overlap": 0.3090909090909091,
+      "impact_captured": 0.4161890459585877
+     },
+     "all": {
+      "spearman": 0.16924598183639816,
+      "top_overlap": 0.25,
+      "impact_captured": 0.411944442505769
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.204788988802563,
+      "top_overlap": 0.01818181818181818,
+      "impact_captured": 0.30200898757599787
+     },
+     "all": {
+      "spearman": -0.11504534663216591,
+      "top_overlap": 0.0,
+      "impact_captured": 0.2801111111111111
+     }
+    }
+   },
+   "upstream_reach": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.10528718690617282,
+      "top_overlap": 0.09090909090909091,
+      "impact_captured": 0.05351418081290867
+     },
+     "all": {
+      "spearman": 0.3475694489161543,
+      "top_overlap": 0.26666666666666666,
+      "impact_captured": 0.3012255524957311
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.201453756239283,
+      "top_overlap": 0.01818181818181818,
+      "impact_captured": 0.06322348949439326
+     },
+     "all": {
+      "spearman": 0.2896863402112307,
+      "top_overlap": 0.05,
+      "impact_captured": 0.08585125007993048
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.10203339471978198,
+      "top_overlap": 0.14545454545454545,
+      "impact_captured": 0.2385672746497489
+     },
+     "all": {
+      "spearman": 0.3391422856459958,
+      "top_overlap": 0.45,
+      "impact_captured": 0.8693333333333333
+     }
+    }
+   },
+   "end_use_reach": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.18657604213774703,
+      "top_overlap": 0.09090909090909091,
+      "impact_captured": 0.11201021912585594
+     },
+     "all": {
+      "spearman": -0.1140434827934319,
+      "top_overlap": 0.05,
+      "impact_captured": 0.07966083688064896
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.4686616180000364,
+      "top_overlap": 0.3090909090909091,
+      "impact_captured": 0.4300005788376219
+     },
+     "all": {
+      "spearman": 0.30739528659991877,
+      "top_overlap": 0.26666666666666666,
+      "impact_captured": 0.4339737613289126
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.298299709010863,
+      "top_overlap": 0.03636363636363636,
+      "impact_captured": 0.3061062648691515
+     },
+     "all": {
+      "spearman": -0.01764415793446198,
+      "top_overlap": 0.0,
+      "impact_captured": 0.2712222222222222
+     }
+    }
+   },
+   "betweenness": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.14968570687385102,
+      "top_overlap": 0.14545454545454545,
+      "impact_captured": 0.24677379522088227
+     },
+     "all": {
+      "spearman": -0.10003827547399426,
+      "top_overlap": 0.11666666666666667,
+      "impact_captured": 0.1409308380101369
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.3596620485016055,
+      "top_overlap": 0.16363636363636364,
+      "impact_captured": 0.2549477419911191
+     },
+     "all": {
+      "spearman": 0.22121638091736454,
+      "top_overlap": 0.15,
+      "impact_captured": 0.2550200582537146
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.20633002966155506,
+      "top_overlap": 0.2545454545454545,
+      "impact_captured": 0.4676182923605604
+     },
+     "all": {
+      "spearman": -0.04434154257193738,
+      "top_overlap": 0.0,
+      "impact_captured": 0.43277777777777776
+     }
+    }
+   },
+   "betweenness_undirected": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.17058253247662075,
+      "top_overlap": 0.16363636363636364,
+      "impact_captured": 0.1906166587621416
+     },
+     "all": {
+      "spearman": 0.04585352711505879,
+      "top_overlap": 0.1,
+      "impact_captured": 0.10885326646107647
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.45796067504256405,
+      "top_overlap": 0.2909090909090909,
+      "impact_captured": 0.4550934672433337
+     },
+     "all": {
+      "spearman": 0.3804279975169535,
+      "top_overlap": 0.26666666666666666,
+      "impact_captured": 0.4467627614177146
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.2874502268615374,
+      "top_overlap": 0.16363636363636364,
+      "impact_captured": 0.37800687285223367
+     },
+     "all": {
+      "spearman": 0.1447103309319774,
+      "top_overlap": 0.0,
+      "impact_captured": 0.3303333333333333
+     }
+    }
+   },
+   "closeness": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.1132013376511149,
+      "top_overlap": 0.09090909090909091,
+      "impact_captured": 0.08415800817643966
+     },
+     "all": {
+      "spearman": -0.015432769167440326,
+      "top_overlap": 0.05,
+      "impact_captured": 0.05462678176666389
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.36771105361123957,
+      "top_overlap": 0.2,
+      "impact_captured": 0.3442835887034227
+     },
+     "all": {
+      "spearman": 0.29076666866933965,
+      "top_overlap": 0.16666666666666666,
+      "impact_captured": 0.3366847010365657
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.20565850734600213,
+      "top_overlap": 0.10909090909090909,
+      "impact_captured": 0.2582606397039387
+     },
+     "all": {
+      "spearman": 0.06605184804736032,
+      "top_overlap": 0.0,
+      "impact_captured": 0.23266666666666666
+     }
+    }
+   },
+   "pagerank": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.08185135991664057,
+      "top_overlap": 0.05454545454545454,
+      "impact_captured": 0.07329391544159318
+     },
+     "all": {
+      "spearman": 0.2902886153395984,
+      "top_overlap": 0.25,
+      "impact_captured": 0.23933650676298565
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.17257283961167574,
+      "top_overlap": 0.01818181818181818,
+      "impact_captured": 0.03470772137369846
+     },
+     "all": {
+      "spearman": 0.24631033169109964,
+      "top_overlap": 0.016666666666666666,
+      "impact_captured": 0.06748307109300447
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.08311928986066063,
+      "top_overlap": 0.10909090909090909,
+      "impact_captured": 0.21781654771345493
+     },
+     "all": {
+      "spearman": 0.28726102700226164,
+      "top_overlap": 0.31666666666666665,
+      "impact_captured": 0.7325555555555555
+     }
+    }
+   },
+   "pagerank_reversed": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.17500098369329142,
+      "top_overlap": 0.14545454545454545,
+      "impact_captured": 0.18425882817664418
+     },
+     "all": {
+      "spearman": -0.15573496777946125,
+      "top_overlap": 0.08333333333333333,
+      "impact_captured": 0.10522257315582279
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.4329860013346291,
+      "top_overlap": 0.36363636363636365,
+      "impact_captured": 0.5103851692913242
+     },
+     "all": {
+      "spearman": 0.254043062176918,
+      "top_overlap": 0.3,
+      "impact_captured": 0.49667006386412604
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.2876474121648515,
+      "top_overlap": 0.07272727272727272,
+      "impact_captured": 0.3811789584985461
+     },
+     "all": {
+      "spearman": -0.05922777508919481,
+      "top_overlap": 0.0,
+      "impact_captured": 0.3263333333333333
+     }
+    }
+   },
+   "eigenvector": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.06322387676639589,
+      "top_overlap": 0.03636363636363636,
+      "impact_captured": 0.012794977119692583
+     },
+     "all": {
+      "spearman": -0.08169575050988385,
+      "top_overlap": 0.0,
+      "impact_captured": 0.007306680658542175
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.2826634288835484,
+      "top_overlap": 0.12727272727272726,
+      "impact_captured": 0.28814346982543987
+     },
+     "all": {
+      "spearman": 0.19993036214201823,
+      "top_overlap": 0.11666666666666667,
+      "impact_captured": 0.28328108673751834
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.1429768285411853,
+      "top_overlap": 0.03636363636363636,
+      "impact_captured": 0.18702088289717156
+     },
+     "all": {
+      "spearman": -0.010017271081522824,
+      "top_overlap": 0.0,
+      "impact_captured": 0.15722222222222224
+     }
+    }
+   },
+   "size": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.3613487568298123,
+      "top_overlap": 0.2545454545454545,
+      "impact_captured": 0.3781133844923944
+     },
+     "all": {
+      "spearman": 0.4744028451553258,
+      "top_overlap": 0.25,
+      "impact_captured": 0.36082658477772983
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.8797637683998086,
+      "top_overlap": 0.509090909090909,
+      "impact_captured": 0.7374565236742854
+     },
+     "all": {
+      "spearman": 0.8897109720215084,
+      "top_overlap": 0.5,
+      "impact_captured": 0.7277289578735469
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.47423708840633216,
+      "top_overlap": 0.18181818181818182,
+      "impact_captured": 0.5688606925720328
+     },
+     "all": {
+      "spearman": 0.5531451447942637,
+      "top_overlap": 0.11666666666666667,
+      "impact_captured": 0.5845555555555556
+     }
+    }
+   },
+   "ttr_x_end_use_value": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.2068877779540948,
+      "top_overlap": 0.14545454545454545,
+      "impact_captured": 0.23048988350155328
+     },
+     "all": {
+      "spearman": -0.0974628875612909,
+      "top_overlap": 0.08333333333333333,
+      "impact_captured": 0.13162321104728178
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.5200932804795186,
+      "top_overlap": 0.3090909090909091,
+      "impact_captured": 0.5048511590594684
+     },
+     "all": {
+      "spearman": 0.35227505340103854,
+      "top_overlap": 0.26666666666666666,
+      "impact_captured": 0.49640217315737684
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.26278296278145946,
+      "top_overlap": 0.01818181818181818,
+      "impact_captured": 0.253634681469733
+     },
+     "all": {
+      "spearman": -0.038987619488722126,
+      "top_overlap": 0.0,
+      "impact_captured": 0.21322222222222223
+     }
+    }
+   },
+   "uncovered_ttr_x_value": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.37239279716936075,
+      "top_overlap": 0.3090909090909091,
+      "impact_captured": 0.5062513084155277
+     },
+     "all": {
+      "spearman": 0.4690284906270773,
+      "top_overlap": 0.25,
+      "impact_captured": 0.3478582972575216
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.5317484339330681,
+      "top_overlap": 0.4,
+      "impact_captured": 0.6202197097425675
+     },
+     "all": {
+      "spearman": 0.592165719604933,
+      "top_overlap": 0.43333333333333335,
+      "impact_captured": 0.6460796733255071
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.2525987808531231,
+      "top_overlap": 0.18181818181818182,
+      "impact_captured": 0.36769759450171824
+     },
+     "all": {
+      "spearman": 0.3778293600835837,
+      "top_overlap": 0.016666666666666666,
+      "impact_captured": 0.3672222222222222
+     }
+    }
+   },
+   "ttr_x_size": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.3773801375228072,
+      "top_overlap": 0.38181818181818183,
+      "impact_captured": 0.5622802999163443
+     },
+     "all": {
+      "spearman": 0.477128622601839,
+      "top_overlap": 0.4,
+      "impact_captured": 0.5735115589037895
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.9086010454253569,
+      "top_overlap": 0.6727272727272727,
+      "impact_captured": 0.8359101628911679
+     },
+     "all": {
+      "spearman": 0.9176806372782204,
+      "top_overlap": 0.65,
+      "impact_captured": 0.843462210020569
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.43794636340078996,
+      "top_overlap": 0.2,
+      "impact_captured": 0.556436690457309
+     },
+     "all": {
+      "spearman": 0.5131845908907077,
+      "top_overlap": 0.13333333333333333,
+      "impact_captured": 0.6128888888888889
+     }
+    }
+   }
+  },
+  "learned": {
+   "gradient boosting (all features)": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.37823837465690496,
+      "top_overlap": 0.4909090909090909,
+      "impact_captured": 0.642341820404678
+     },
+     "all": {
+      "spearman": 0.5705205889086669,
+      "top_overlap": 0.6833333333333333,
+      "impact_captured": 0.7669528898916702
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.9007157857155254,
+      "top_overlap": 0.5818181818181818,
+      "impact_captured": 0.8227462099332156
+     },
+     "all": {
+      "spearman": 0.9147699616458067,
+      "top_overlap": 0.6,
+      "impact_captured": 0.8155617974105064
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.47434346993753423,
+      "top_overlap": 0.34545454545454546,
+      "impact_captured": 0.6638910917261432
+     },
+     "all": {
+      "spearman": 0.6248106466090155,
+      "top_overlap": 0.6833333333333333,
+      "impact_captured": 1.0
+     }
+    }
+   },
+   "bidirectional GNN (ensemble of 3)": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.3855613226010906,
+      "top_overlap": 0.41818181818181815,
+      "impact_captured": 0.4868573027042343
+     },
+     "all": {
+      "spearman": 0.5732582103268834,
+      "top_overlap": 0.6333333333333333,
+      "impact_captured": 0.7502812707451109
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.9057974698551593,
+      "top_overlap": 0.4909090909090909,
+      "impact_captured": 0.7299179255519385
+     },
+     "all": {
+      "spearman": 0.9146121212584175,
+      "top_overlap": 0.48333333333333334,
+      "impact_captured": 0.7236041032629946
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.4880818396627314,
+      "top_overlap": 0.43636363636363634,
+      "impact_captured": 0.7093576526566218
+     },
+     "all": {
+      "spearman": 0.6336382013318771,
+      "top_overlap": 0.6,
+      "impact_captured": 0.9951111111111111
+     }
+    }
+   }
+  },
+  "twin": {
+   "rei": {
+    "suppliers": {
+     "spearman": 0.6847747441793857,
+     "top_overlap": 0.6363636363636364,
+     "impact_captured": 0.7196589423395047
+    },
+    "all": {
+     "spearman": 0.8350648945437361,
+     "top_overlap": 0.8333333333333334,
+     "impact_captured": 0.8484605790001982
+    }
+   },
+   "spill": {
+    "suppliers": {
+     "spearman": 0.9237466988139511,
+     "top_overlap": 0.6909090909090909,
+     "impact_captured": 0.8247463876162924
+    },
+    "all": {
+     "spearman": 0.9243411627369186,
+     "top_overlap": 0.6666666666666666,
+     "impact_captured": 0.8273557596366546
+    }
+   },
+   "tts": {
+    "suppliers": {
+     "spearman": 0.6547754891949306,
+     "top_overlap": 0.6727272727272727,
+     "impact_captured": 0.7482157018239493
+    },
+    "all": {
+     "spearman": 0.7988817776619586,
+     "top_overlap": 1.0,
+     "impact_captured": 1.0
+    }
+   }
+  },
+  "strategic": {
+   "base": {
+    "mean": {
+     "rei": 0.06002042033772741,
+     "spill": 0.0002028721506578783,
+     "fails": 0.0016666666666666668
+    },
+    "total_failures": 2.0,
+    "share_nodes_causing_failures": 0.0016666666666666668
+   },
+   "priority": {
+    "mean": {
+     "rei": 0.05988332460138927,
+     "spill": 0.00020681063588912156,
+     "fails": 0.0025
+    },
+    "total_failures": 3.0,
+    "share_nodes_causing_failures": 0.0025,
+    "rank_spearman_vs_base": {
+     "rei": 0.9876121482086685,
+     "spill": 0.998880214500149
+    }
+   },
+   "concessions": {
+    "mean": {
+     "rei": 0.06002042033772741,
+     "spill": 0.0002028721506578783,
+     "fails": 0.0016666666666666668
+    },
+    "total_failures": 2.0,
+    "share_nodes_causing_failures": 0.0016666666666666668,
+    "rank_spearman_vs_base": {
+     "rei": 0.9999999999999999,
+     "spill": 1.0
+    }
+   },
+   "pricing": {
+    "mean": {
+     "rei": 0.06002042033772741,
+     "spill": 0.0002028721506578783,
+     "fails": 0.0016666666666666668
+    },
+    "total_failures": 2.0,
+    "share_nodes_causing_failures": 0.0016666666666666668,
+    "rank_spearman_vs_base": {
+     "rei": 0.9999999999999999,
+     "spill": 1.0
+    }
+   },
+   "all_strategic": {
+    "mean": {
+     "rei": 0.05988332460138927,
+     "spill": 0.000206809893832172,
+     "fails": 0.0016666666666666668
+    },
+    "total_failures": 2.0,
+    "share_nodes_causing_failures": 0.0016666666666666668,
+    "rank_spearman_vs_base": {
+     "rei": 0.9876121482086685,
+     "spill": 0.998880214500149
+    }
+   }
+  },
+  "label_summary": {
+   "suppliers": {
+    "rei": {
+     "zero_share": 0.9127272727272727,
+     "nonzero_or_finite_share": 0.08727272727272728,
+     "q50": 0.0,
+     "q99": 0.8785206240592464
+    },
+    "spill": {
+     "zero_share": 0.0,
+     "nonzero_or_finite_share": 1.0,
+     "q50": 7.808269381377138e-06,
+     "q99": 0.0034491424473339933
+    },
+    "tts": {
+     "zero_share": 0.0,
+     "nonzero_or_finite_share": 0.14545454545454545,
+     "q50": 150.0,
+     "q99": 150.0
+    }
+   },
+   "all": {
+    "rei": {
+     "zero_share": 0.8366666666666667,
+     "nonzero_or_finite_share": 0.16333333333333333,
+     "q50": 0.0,
+     "q99": 1.2061384879201924
+    },
+    "spill": {
+     "zero_share": 0.0,
+     "nonzero_or_finite_share": 1.0,
+     "q50": 1.1534683284316395e-05,
+     "q99": 0.0031865582124900494
+    },
+    "tts": {
+     "zero_share": 0.08166666666666667,
+     "nonzero_or_finite_share": 0.215,
+     "q50": 150.0,
+     "q99": 150.0
+    }
+   }
+  },
+  "spend_vs_impact_spearman": {
+   "rei": 0.3613487568298123,
+   "spill": 0.8797637683998086
+  },
+  "ttr_gt_tts_share_suppliers": 0.07727272727272727
+ },
+ "seed1": {
+  "measures": {
+   "out_degree": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.19635641637138354,
+      "top_overlap": 0.14545454545454545,
+      "impact_captured": 0.08889873864180824
+     },
+     "all": {
+      "spearman": -0.14737817122924413,
+      "top_overlap": 0.03333333333333333,
+      "impact_captured": 0.04882683822609993
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.4511748625548497,
+      "top_overlap": 0.2545454545454545,
+      "impact_captured": 0.38010152809962205
+     },
+     "all": {
+      "spearman": 0.26611990244379746,
+      "top_overlap": 0.23333333333333334,
+      "impact_captured": 0.36066619236551895
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.3145298339312019,
+      "top_overlap": 0.03636363636363636,
+      "impact_captured": 0.3749835418038183
+     },
+     "all": {
+      "spearman": -0.04574380477226979,
+      "top_overlap": 0.0,
+      "impact_captured": 0.348
+     }
+    }
+   },
+   "in_degree": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.10644816706362871,
+      "top_overlap": 0.12727272727272726,
+      "impact_captured": 0.09086954628111127
+     },
+     "all": {
+      "spearman": 0.17949455385146101,
+      "top_overlap": 0.2,
+      "impact_captured": 0.16752507698484956
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.1770562668690513,
+      "top_overlap": 0.10909090909090909,
+      "impact_captured": 0.09833103917453401
+     },
+     "all": {
+      "spearman": 0.20165670517710294,
+      "top_overlap": 0.11666666666666667,
+      "impact_captured": 0.12236336814273785
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.06112104241062051,
+      "top_overlap": 0.14545454545454545,
+      "impact_captured": 0.2720210664911126
+     },
+     "all": {
+      "spearman": 0.14090423306479313,
+      "top_overlap": 0.15,
+      "impact_captured": 0.41933333333333334
+     }
+    }
+   },
+   "downstream_reach": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.04906388335679977,
+      "top_overlap": 0.07272727272727272,
+      "impact_captured": 0.05096246729365815
+     },
+     "all": {
+      "spearman": -0.23160565413156597,
+      "top_overlap": 0.03333333333333333,
+      "impact_captured": 0.023665236365317494
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.2944691150632782,
+      "top_overlap": 0.21818181818181817,
+      "impact_captured": 0.28997081058948165
+     },
+     "all": {
+      "spearman": 0.14420929216334097,
+      "top_overlap": 0.2,
+      "impact_captured": 0.26767661994792796
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.16663762633284693,
+      "top_overlap": 0.0,
+      "impact_captured": 0.313100724160632
+     },
+     "all": {
+      "spearman": -0.1331470657056809,
+      "top_overlap": 0.0,
+      "impact_captured": 0.26422222222222225
+     }
+    }
+   },
+   "upstream_reach": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.16561392887750703,
+      "top_overlap": 0.12727272727272726,
+      "impact_captured": 0.12007907509129306
+     },
+     "all": {
+      "spearman": 0.3704204590121102,
+      "top_overlap": 0.36666666666666664,
+      "impact_captured": 0.4172250220002657
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.2346014903936054,
+      "top_overlap": 0.03636363636363636,
+      "impact_captured": 0.07268886863301968
+     },
+     "all": {
+      "spearman": 0.3081067873651291,
+      "top_overlap": 0.11666666666666667,
+      "impact_captured": 0.17733379716773925
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.1157607570170707,
+      "top_overlap": 0.2,
+      "impact_captured": 0.28071099407504935
+     },
+     "all": {
+      "spearman": 0.32515428963329557,
+      "top_overlap": 0.55,
+      "impact_captured": 0.8245555555555556
+     }
+    }
+   },
+   "end_use_reach": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.143170024666874,
+      "top_overlap": 0.09090909090909091,
+      "impact_captured": 0.05655016771759618
+     },
+     "all": {
+      "spearman": -0.13614568481812986,
+      "top_overlap": 0.03333333333333333,
+      "impact_captured": 0.027744581253062322
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.4293812514016638,
+      "top_overlap": 0.23636363636363636,
+      "impact_captured": 0.32264147181661507
+     },
+     "all": {
+      "spearman": 0.2787873283558842,
+      "top_overlap": 0.21666666666666667,
+      "impact_captured": 0.2960479089965022
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.24579714428334426,
+      "top_overlap": 0.01818181818181818,
+      "impact_captured": 0.33127057274522714
+     },
+     "all": {
+      "spearman": -0.0471297569709404,
+      "top_overlap": 0.0,
+      "impact_captured": 0.289
+     }
+    }
+   },
+   "betweenness": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.2032745771864456,
+      "top_overlap": 0.23636363636363636,
+      "impact_captured": 0.20069516826532102
+     },
+     "all": {
+      "spearman": -0.050191501400560334,
+      "top_overlap": 0.06666666666666667,
+      "impact_captured": 0.10242535187595996
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.3786621617083859,
+      "top_overlap": 0.21818181818181817,
+      "impact_captured": 0.29857492733043484
+     },
+     "all": {
+      "spearman": 0.25183361008574895,
+      "top_overlap": 0.2,
+      "impact_captured": 0.2841450656547574
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.20029785985610965,
+      "top_overlap": 0.23636363636363636,
+      "impact_captured": 0.4437129690585912
+     },
+     "all": {
+      "spearman": -0.03780324026343965,
+      "top_overlap": 0.0,
+      "impact_captured": 0.41688888888888886
+     }
+    }
+   },
+   "betweenness_undirected": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.21945281104103082,
+      "top_overlap": 0.18181818181818182,
+      "impact_captured": 0.11136669887949642
+     },
+     "all": {
+      "spearman": 0.08251280887218557,
+      "top_overlap": 0.03333333333333333,
+      "impact_captured": 0.05171490691417899
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.45547478837857525,
+      "top_overlap": 0.2545454545454545,
+      "impact_captured": 0.32075576535232325
+     },
+     "all": {
+      "spearman": 0.3837802413070924,
+      "top_overlap": 0.21666666666666667,
+      "impact_captured": 0.29615321223012714
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.2899637497264303,
+      "top_overlap": 0.09090909090909091,
+      "impact_captured": 0.3719552337063858
+     },
+     "all": {
+      "spearman": 0.14311421766469107,
+      "top_overlap": 0.0,
+      "impact_captured": 0.32755555555555554
+     }
+    }
+   },
+   "closeness": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.13745791812608224,
+      "top_overlap": 0.10909090909090909,
+      "impact_captured": 0.0818696264140833
+     },
+     "all": {
+      "spearman": -0.03568947442150617,
+      "top_overlap": 0.03333333333333333,
+      "impact_captured": 0.03801746977958076
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.34380871927730905,
+      "top_overlap": 0.18181818181818182,
+      "impact_captured": 0.26063697128065016
+     },
+     "all": {
+      "spearman": 0.2599765304915916,
+      "top_overlap": 0.15,
+      "impact_captured": 0.23916562234292488
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.20075841297573951,
+      "top_overlap": 0.01818181818181818,
+      "impact_captured": 0.25477287689269257
+     },
+     "all": {
+      "spearman": 0.021220413364434983,
+      "top_overlap": 0.0,
+      "impact_captured": 0.215
+     }
+    }
+   },
+   "pagerank": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.15708485330084757,
+      "top_overlap": 0.16363636363636364,
+      "impact_captured": 0.1563540901786947
+     },
+     "all": {
+      "spearman": 0.3395797177348263,
+      "top_overlap": 0.23333333333333334,
+      "impact_captured": 0.214609877314736
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.22936860694764705,
+      "top_overlap": 0.05454545454545454,
+      "impact_captured": 0.08358456382144092
+     },
+     "all": {
+      "spearman": 0.2944509474305056,
+      "top_overlap": 0.05,
+      "impact_captured": 0.09233717985773658
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.10777649545953463,
+      "top_overlap": 0.2,
+      "impact_captured": 0.2800526662277814
+     },
+     "all": {
+      "spearman": 0.2968851313983606,
+      "top_overlap": 0.36666666666666664,
+      "impact_captured": 0.6741111111111111
+     }
+    }
+   },
+   "pagerank_reversed": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.15977255366382195,
+      "top_overlap": 0.09090909090909091,
+      "impact_captured": 0.05978335775350938
+     },
+     "all": {
+      "spearman": -0.15832966302976448,
+      "top_overlap": 0.03333333333333333,
+      "impact_captured": 0.02776135785963397
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.41448386822508587,
+      "top_overlap": 0.21818181818181817,
+      "impact_captured": 0.3164234060665772
+     },
+     "all": {
+      "spearman": 0.24491003346860232,
+      "top_overlap": 0.2,
+      "impact_captured": 0.2924473374104767
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.2812376133126457,
+      "top_overlap": 0.01818181818181818,
+      "impact_captured": 0.36129032258064514
+     },
+     "all": {
+      "spearman": -0.05474311118618936,
+      "top_overlap": 0.0,
+      "impact_captured": 0.3048888888888889
+     }
+    }
+   },
+   "eigenvector": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.08006266703928269,
+      "top_overlap": 0.05454545454545454,
+      "impact_captured": 0.05360426148948806
+     },
+     "all": {
+      "spearman": -0.10577450409698859,
+      "top_overlap": 0.03333333333333333,
+      "impact_captured": 0.024891995731432776
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.2609774266836503,
+      "top_overlap": 0.09090909090909091,
+      "impact_captured": 0.1782162911049508
+     },
+     "all": {
+      "spearman": 0.17157506149265983,
+      "top_overlap": 0.08333333333333333,
+      "impact_captured": 0.16544322224496788
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.13338502396368784,
+      "top_overlap": 0.01818181818181818,
+      "impact_captured": 0.13838051349572086
+     },
+     "all": {
+      "spearman": -0.05445763932156,
+      "top_overlap": 0.0,
+      "impact_captured": 0.12477777777777778
+     }
+    }
+   },
+   "size": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.32960988013993453,
+      "top_overlap": 0.16363636363636364,
+      "impact_captured": 0.340031244408152
+     },
+     "all": {
+      "spearman": 0.42841754298077495,
+      "top_overlap": 0.26666666666666666,
+      "impact_captured": 0.5553490953338314
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.8689387947653452,
+      "top_overlap": 0.5272727272727272,
+      "impact_captured": 0.6777654629068512
+     },
+     "all": {
+      "spearman": 0.8781730820646403,
+      "top_overlap": 0.55,
+      "impact_captured": 0.6994924094126181
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.4657773563579434,
+      "top_overlap": 0.14545454545454545,
+      "impact_captured": 0.4666227781435155
+     },
+     "all": {
+      "spearman": 0.5266143079017583,
+      "top_overlap": 0.16666666666666666,
+      "impact_captured": 0.5713333333333334
+     }
+    }
+   },
+   "ttr_x_end_use_value": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.16420134859095661,
+      "top_overlap": 0.16363636363636364,
+      "impact_captured": 0.28879970826215967
+     },
+     "all": {
+      "spearman": -0.11718353232066546,
+      "top_overlap": 0.05,
+      "impact_captured": 0.13410876123553073
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.46858619655739914,
+      "top_overlap": 0.36363636363636365,
+      "impact_captured": 0.5686873458728098
+     },
+     "all": {
+      "spearman": 0.31487481105365533,
+      "top_overlap": 0.31666666666666665,
+      "impact_captured": 0.5280883826322128
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.23838722144819652,
+      "top_overlap": 0.03636363636363636,
+      "impact_captured": 0.3161290322580645
+     },
+     "all": {
+      "spearman": -0.049624169568853946,
+      "top_overlap": 0.0,
+      "impact_captured": 0.2858888888888889
+     }
+    }
+   },
+   "uncovered_ttr_x_value": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.3245745117129696,
+      "top_overlap": 0.23636363636363636,
+      "impact_captured": 0.44665971018047923
+     },
+     "all": {
+      "spearman": 0.43614416308980225,
+      "top_overlap": 0.13333333333333333,
+      "impact_captured": 0.3869054398763169
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.4580922450907881,
+      "top_overlap": 0.38181818181818183,
+      "impact_captured": 0.6404598624477046
+     },
+     "all": {
+      "spearman": 0.5213885323231642,
+      "top_overlap": 0.36666666666666664,
+      "impact_captured": 0.6343302761717708
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.21762314830066895,
+      "top_overlap": 0.09090909090909091,
+      "impact_captured": 0.2780776826859776
+     },
+     "all": {
+      "spearman": 0.34737266525977384,
+      "top_overlap": 0.03333333333333333,
+      "impact_captured": 0.268
+     }
+    }
+   },
+   "ttr_x_size": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.35906103202391515,
+      "top_overlap": 0.3090909090909091,
+      "impact_captured": 0.5212174387466959
+     },
+     "all": {
+      "spearman": 0.4456886198051867,
+      "top_overlap": 0.2833333333333333,
+      "impact_captured": 0.6496595961617839
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.9000457776486517,
+      "top_overlap": 0.7090909090909091,
+      "impact_captured": 0.8906617456592303
+     },
+     "all": {
+      "spearman": 0.9100120208416811,
+      "top_overlap": 0.7,
+      "impact_captured": 0.9037263404728806
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.4501117481054994,
+      "top_overlap": 0.16363636363636364,
+      "impact_captured": 0.5169190256747861
+     },
+     "all": {
+      "spearman": 0.5067920585036233,
+      "top_overlap": 0.15,
+      "impact_captured": 0.5798888888888889
+     }
+    }
+   }
+  },
+  "learned": {
+   "gradient boosting (all features)": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.3196684118431085,
+      "top_overlap": 0.5636363636363636,
+      "impact_captured": 0.6855599212810152
+     },
+     "all": {
+      "spearman": 0.5287511380138528,
+      "top_overlap": 0.65,
+      "impact_captured": 0.7643159181243852
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.9010042187112252,
+      "top_overlap": 0.6727272727272727,
+      "impact_captured": 0.8569220078133358
+     },
+     "all": {
+      "spearman": 0.9152041911140216,
+      "top_overlap": 0.6833333333333333,
+      "impact_captured": 0.8809467433386787
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.45541095807597487,
+      "top_overlap": 0.509090909090909,
+      "impact_captured": 0.7395655036208032
+     },
+     "all": {
+      "spearman": 0.6059350804318226,
+      "top_overlap": 0.5666666666666667,
+      "impact_captured": 0.9938888888888889
+     }
+    }
+   },
+   "bidirectional GNN (ensemble of 3)": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.3907353317826543,
+      "top_overlap": 0.32727272727272727,
+      "impact_captured": 0.4730385851546172
+     },
+     "all": {
+      "spearman": 0.5717152879750979,
+      "top_overlap": 0.6666666666666666,
+      "impact_captured": 0.8548242346078778
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.9112459431784654,
+      "top_overlap": 0.4909090909090909,
+      "impact_captured": 0.6944883308174714
+     },
+     "all": {
+      "spearman": 0.9188450408646117,
+      "top_overlap": 0.5,
+      "impact_captured": 0.7153313309283332
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.4958177345339655,
+      "top_overlap": 0.4,
+      "impact_captured": 0.6504279131007241
+     },
+     "all": {
+      "spearman": 0.6330279493169989,
+      "top_overlap": 0.6333333333333333,
+      "impact_captured": 0.9927777777777778
+     }
+    }
+   }
+  },
+  "twin": {
+   "rei": {
+    "suppliers": {
+     "spearman": 0.6323327683142506,
+     "top_overlap": 0.6545454545454545,
+     "impact_captured": 0.8325488744500497
+    },
+    "all": {
+     "spearman": 0.7987871447345556,
+     "top_overlap": 0.7666666666666667,
+     "impact_captured": 0.9291393765008088
+    }
+   },
+   "spill": {
+    "suppliers": {
+     "spearman": 0.9085491685981109,
+     "top_overlap": 0.7272727272727273,
+     "impact_captured": 0.9056087320051366
+    },
+    "all": {
+     "spearman": 0.9104232364050252,
+     "top_overlap": 0.7166666666666667,
+     "impact_captured": 0.8899074657136902
+    }
+   },
+   "tts": {
+    "suppliers": {
+     "spearman": 0.6130887399163106,
+     "top_overlap": 0.6363636363636364,
+     "impact_captured": 0.6904542462146149
+    },
+    "all": {
+     "spearman": 0.770121166585027,
+     "top_overlap": 1.0,
+     "impact_captured": 1.0
+    }
+   }
+  },
+  "strategic": {
+   "base": {
+    "mean": {
+     "rei": 0.05826447865678892,
+     "spill": 0.0002010699670466805,
+     "fails": 0.0
+    },
+    "total_failures": 0.0,
+    "share_nodes_causing_failures": 0.0
+   },
+   "priority": {
+    "mean": {
+     "rei": 0.059704170240500454,
+     "spill": 0.0002046652697863991,
+     "fails": 0.0
+    },
+    "total_failures": 0.0,
+    "share_nodes_causing_failures": 0.0,
+    "rank_spearman_vs_base": {
+     "rei": 0.9882081022797551,
+     "spill": 0.998324304391878
+    }
+   },
+   "concessions": {
+    "mean": {
+     "rei": 0.05826447865678892,
+     "spill": 0.0002010676203691955,
+     "fails": 0.0
+    },
+    "total_failures": 0.0,
+    "share_nodes_causing_failures": 0.0,
+    "rank_spearman_vs_base": {
+     "rei": 1.0,
+     "spill": 0.9999847361005111
+    }
+   },
+   "pricing": {
+    "mean": {
+     "rei": 0.05826447865678892,
+     "spill": 0.0002010699670466805,
+     "fails": 0.0
+    },
+    "total_failures": 0.0,
+    "share_nodes_causing_failures": 0.0,
+    "rank_spearman_vs_base": {
+     "rei": 1.0,
+     "spill": 1.0
+    }
+   },
+   "all_strategic": {
+    "mean": {
+     "rei": 0.059704170240500454,
+     "spill": 0.00020466292310891406,
+     "fails": 0.0
+    },
+    "total_failures": 0.0,
+    "share_nodes_causing_failures": 0.0,
+    "rank_spearman_vs_base": {
+     "rei": 0.9882081022797551,
+     "spill": 0.9983092557703166
+    }
+   }
+  },
+  "label_summary": {
+   "suppliers": {
+    "rei": {
+     "zero_share": 0.8963636363636364,
+     "nonzero_or_finite_share": 0.10363636363636364,
+     "q50": 0.0,
+     "q99": 0.5134599691242936
+    },
+    "spill": {
+     "zero_share": 0.0,
+     "nonzero_or_finite_share": 1.0,
+     "q50": 1.0253666565380415e-05,
+     "q99": 0.002760259734130068
+    },
+    "tts": {
+     "zero_share": 0.0,
+     "nonzero_or_finite_share": 0.16,
+     "q50": 150.0,
+     "q99": 150.0
+    }
+   },
+   "all": {
+    "rei": {
+     "zero_share": 0.8216666666666667,
+     "nonzero_or_finite_share": 0.17833333333333334,
+     "q50": 0.0,
+     "q99": 1.1424636604178853
+    },
+    "spill": {
+     "zero_share": 0.0,
+     "nonzero_or_finite_share": 1.0,
+     "q50": 1.42412955743313e-05,
+     "q99": 0.0028325140222592864
+    },
+    "tts": {
+     "zero_share": 0.08,
+     "nonzero_or_finite_share": 0.22666666666666666,
+     "q50": 150.0,
+     "q99": 150.0
+    }
+   }
+  },
+  "spend_vs_impact_spearman": {
+   "rei": 0.32960988013993453,
+   "spill": 0.8689387947653452
+  },
+  "ttr_gt_tts_share_suppliers": 0.0890909090909091
+ },
+ "seed2": {
+  "measures": {
+   "out_degree": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.258868065294974,
+      "top_overlap": 0.10909090909090909,
+      "impact_captured": 0.24973006320031896
+     },
+     "all": {
+      "spearman": -0.10072915006181454,
+      "top_overlap": 0.05,
+      "impact_captured": 0.1581570669143298
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.4449236867465263,
+      "top_overlap": 0.2545454545454545,
+      "impact_captured": 0.4004113334713802
+     },
+     "all": {
+      "spearman": 0.2586132996521465,
+      "top_overlap": 0.23333333333333334,
+      "impact_captured": 0.3902984447721654
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.36979584284234784,
+      "top_overlap": 0.05454545454545454,
+      "impact_captured": 0.49063277872396177
+     },
+     "all": {
+      "spearman": 0.011702679430636164,
+      "top_overlap": 0.0,
+      "impact_captured": 0.4478888888888889
+     }
+    }
+   },
+   "in_degree": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.049519962496706635,
+      "top_overlap": 0.09090909090909091,
+      "impact_captured": 0.20021052096999764
+     },
+     "all": {
+      "spearman": 0.14734762739682705,
+      "top_overlap": 0.18333333333333332,
+      "impact_captured": 0.2981049651435313
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.13080089306428982,
+      "top_overlap": 0.07272727272727272,
+      "impact_captured": 0.19224762899990777
+     },
+     "all": {
+      "spearman": 0.16143886278878938,
+      "top_overlap": 0.1,
+      "impact_captured": 0.22395911596379417
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": -0.01095148443683776,
+      "top_overlap": 0.05454545454545454,
+      "impact_captured": 0.18813048604742566
+     },
+     "all": {
+      "spearman": 0.089835612120713,
+      "top_overlap": 0.18333333333333332,
+      "impact_captured": 0.4037777777777778
+     }
+    }
+   },
+   "downstream_reach": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.10842351837044065,
+      "top_overlap": 0.03636363636363636,
+      "impact_captured": 0.0721318219417784
+     },
+     "all": {
+      "spearman": -0.1865909955724344,
+      "top_overlap": 0.016666666666666666,
+      "impact_captured": 0.045987530679909384
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.3122616580730015,
+      "top_overlap": 0.12727272727272726,
+      "impact_captured": 0.19869164538576897
+     },
+     "all": {
+      "spearman": 0.15560080315630456,
+      "top_overlap": 0.15,
+      "impact_captured": 0.2085264673565456
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.21477163879898736,
+      "top_overlap": 0.0,
+      "impact_captured": 0.3517620856805974
+     },
+     "all": {
+      "spearman": -0.08376999962732838,
+      "top_overlap": 0.0,
+      "impact_captured": 0.31155555555555553
+     }
+    }
+   },
+   "upstream_reach": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.128583776364654,
+      "top_overlap": 0.10909090909090909,
+      "impact_captured": 0.15320922005794227
+     },
+     "all": {
+      "spearman": 0.34065216673291976,
+      "top_overlap": 0.3,
+      "impact_captured": 0.3616475747200924
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.20952496095806986,
+      "top_overlap": 0.05454545454545454,
+      "impact_captured": 0.10098892424681459
+     },
+     "all": {
+      "spearman": 0.2890311899558384,
+      "top_overlap": 0.06666666666666667,
+      "impact_captured": 0.1463299805981303
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.06432928439200393,
+      "top_overlap": 0.14545454545454545,
+      "impact_captured": 0.21027119088169788
+     },
+     "all": {
+      "spearman": 0.27770081722686923,
+      "top_overlap": 0.4666666666666667,
+      "impact_captured": 0.7413333333333333
+     }
+    }
+   },
+   "end_use_reach": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.1912236963476913,
+      "top_overlap": 0.01818181818181818,
+      "impact_captured": 0.01294220378721081
+     },
+     "all": {
+      "spearman": -0.09455758519990196,
+      "top_overlap": 0.016666666666666666,
+      "impact_captured": 0.048072219366463796
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.45432504052137584,
+      "top_overlap": 0.12727272727272726,
+      "impact_captured": 0.16717688384324766
+     },
+     "all": {
+      "spearman": 0.30232246744891034,
+      "top_overlap": 0.13333333333333333,
+      "impact_captured": 0.18866132583383108
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.29637096352052456,
+      "top_overlap": 0.0,
+      "impact_captured": 0.35922966068387263
+     },
+     "all": {
+      "spearman": 0.009188379044673031,
+      "top_overlap": 0.0,
+      "impact_captured": 0.31677777777777777
+     }
+    }
+   },
+   "betweenness": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.1977955650487656,
+      "top_overlap": 0.10909090909090909,
+      "impact_captured": 0.2518680584471466
+     },
+     "all": {
+      "spearman": -0.05299352078399871,
+      "top_overlap": 0.1,
+      "impact_captured": 0.18569615615506996
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.35318395767160543,
+      "top_overlap": 0.2,
+      "impact_captured": 0.3022347286568666
+     },
+     "all": {
+      "spearman": 0.22353121222516714,
+      "top_overlap": 0.2,
+      "impact_captured": 0.32768469862070887
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.1929217643685579,
+      "top_overlap": 0.23636363636363636,
+      "impact_captured": 0.5570548932267785
+     },
+     "all": {
+      "spearman": -0.0316055537112066,
+      "top_overlap": 0.0,
+      "impact_captured": 0.49844444444444447
+     }
+    }
+   },
+   "betweenness_undirected": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.18776700940235708,
+      "top_overlap": 0.09090909090909091,
+      "impact_captured": 0.21286212830996165
+     },
+     "all": {
+      "spearman": 0.057394480078134955,
+      "top_overlap": 0.05,
+      "impact_captured": 0.13700040103422773
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.41289246644810174,
+      "top_overlap": 0.2,
+      "impact_captured": 0.3841704777818325
+     },
+     "all": {
+      "spearman": 0.3389367069241267,
+      "top_overlap": 0.2,
+      "impact_captured": 0.3805243763245714
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.2587189351553432,
+      "top_overlap": 0.05454545454545454,
+      "impact_captured": 0.472553386610769
+     },
+     "all": {
+      "spearman": 0.11623189282824785,
+      "top_overlap": 0.0,
+      "impact_captured": 0.4285555555555556
+     }
+    }
+   },
+   "closeness": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.08902662150170312,
+      "top_overlap": 0.03636363636363636,
+      "impact_captured": 0.11558497642718288
+     },
+     "all": {
+      "spearman": -0.04861334480940628,
+      "top_overlap": 0.016666666666666666,
+      "impact_captured": 0.0732013623703029
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.3084328161964934,
+      "top_overlap": 0.10909090909090909,
+      "impact_captured": 0.22892849020020856
+     },
+     "all": {
+      "spearman": 0.22351703542099974,
+      "top_overlap": 0.1,
+      "impact_captured": 0.2192841563341962
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.14960815213489778,
+      "top_overlap": 0.05454545454545454,
+      "impact_captured": 0.37036551814489715
+     },
+     "all": {
+      "spearman": 0.005372842887360325,
+      "top_overlap": 0.0,
+      "impact_captured": 0.3141111111111111
+     }
+    }
+   },
+   "pagerank": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.12365656618725646,
+      "top_overlap": 0.07272727272727272,
+      "impact_captured": 0.1556065671884859
+     },
+     "all": {
+      "spearman": 0.3041261109188826,
+      "top_overlap": 0.26666666666666666,
+      "impact_captured": 0.3107431864769458
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.1931785737309983,
+      "top_overlap": 0.05454545454545454,
+      "impact_captured": 0.135601725430974
+     },
+     "all": {
+      "spearman": 0.2632057643952512,
+      "top_overlap": 0.05,
+      "impact_captured": 0.10556301378473083
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.047887211163462506,
+      "top_overlap": 0.10909090909090909,
+      "impact_captured": 0.20555482772173458
+     },
+     "all": {
+      "spearman": 0.23309082322051805,
+      "top_overlap": 0.38333333333333336,
+      "impact_captured": 0.6192222222222222
+     }
+    }
+   },
+   "pagerank_reversed": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.19765408000194779,
+      "top_overlap": 0.05454545454545454,
+      "impact_captured": 0.17821947132028026
+     },
+     "all": {
+      "spearman": -0.1276913295081623,
+      "top_overlap": 0.03333333333333333,
+      "impact_captured": 0.11286854489933132
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.4135121481785516,
+      "top_overlap": 0.2,
+      "impact_captured": 0.32863873836339513
+     },
+     "all": {
+      "spearman": 0.24072695776178102,
+      "top_overlap": 0.2,
+      "impact_captured": 0.32983052876116936
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.31484599889582393,
+      "top_overlap": 0.03636363636363636,
+      "impact_captured": 0.4337744006288484
+     },
+     "all": {
+      "spearman": -0.01407123712674403,
+      "top_overlap": 0.0,
+      "impact_captured": 0.3814444444444444
+     }
+    }
+   },
+   "eigenvector": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.02604062108070586,
+      "top_overlap": 0.0,
+      "impact_captured": 0.006005432174656474
+     },
+     "all": {
+      "spearman": -0.12091399215726302,
+      "top_overlap": 0.0,
+      "impact_captured": 0.003803312769495187
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.22334725018619525,
+      "top_overlap": 0.07272727272727272,
+      "impact_captured": 0.10826727687416772
+     },
+     "all": {
+      "spearman": 0.13497872774278016,
+      "top_overlap": 0.08333333333333333,
+      "impact_captured": 0.11361395245163405
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.08715533014561375,
+      "top_overlap": 0.01818181818181818,
+      "impact_captured": 0.2325429058037469
+     },
+     "all": {
+      "spearman": -0.06527570340685582,
+      "top_overlap": 0.0,
+      "impact_captured": 0.19722222222222222
+     }
+    }
+   },
+   "size": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.37557480625473944,
+      "top_overlap": 0.2,
+      "impact_captured": 0.32324321662753913
+     },
+     "all": {
+      "spearman": 0.4635261301576225,
+      "top_overlap": 0.2,
+      "impact_captured": 0.34512771233472384
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.8866081016295354,
+      "top_overlap": 0.41818181818181815,
+      "impact_captured": 0.6142983752380435
+     },
+     "all": {
+      "spearman": 0.8937846415171121,
+      "top_overlap": 0.4666666666666667,
+      "impact_captured": 0.6344376145320758
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.5130225840601671,
+      "top_overlap": 0.12727272727272726,
+      "impact_captured": 0.490501768636185
+     },
+     "all": {
+      "spearman": 0.5686944308183536,
+      "top_overlap": 0.05,
+      "impact_captured": 0.49933333333333335
+     }
+    }
+   },
+   "ttr_x_end_use_value": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.21921395738467578,
+      "top_overlap": 0.12727272727272726,
+      "impact_captured": 0.32299220387003946
+     },
+     "all": {
+      "spearman": -0.07177130773239579,
+      "top_overlap": 0.11666666666666667,
+      "impact_captured": 0.21220402161352692
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.4934747114138718,
+      "top_overlap": 0.2909090909090909,
+      "impact_captured": 0.46965681552594635
+     },
+     "all": {
+      "spearman": 0.3385234292865107,
+      "top_overlap": 0.2833333333333333,
+      "impact_captured": 0.48030153860876484
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.2727179176543134,
+      "top_overlap": 0.05454545454545454,
+      "impact_captured": 0.29411764705882354
+     },
+     "all": {
+      "spearman": -0.005359270906232515,
+      "top_overlap": 0.0,
+      "impact_captured": 0.2634444444444444
+     }
+    }
+   },
+   "uncovered_ttr_x_value": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.41264745764553784,
+      "top_overlap": 0.2727272727272727,
+      "impact_captured": 0.5107600327686517
+     },
+     "all": {
+      "spearman": 0.5029937252942306,
+      "top_overlap": 0.21666666666666667,
+      "impact_captured": 0.3516548318066118
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.5127088515078364,
+      "top_overlap": 0.43636363636363634,
+      "impact_captured": 0.6243170566843714
+     },
+     "all": {
+      "spearman": 0.5766913333260524,
+      "top_overlap": 0.43333333333333335,
+      "impact_captured": 0.6421543050961191
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.2949154217843545,
+      "top_overlap": 0.12727272727272726,
+      "impact_captured": 0.3759989519192978
+     },
+     "all": {
+      "spearman": 0.40956817756895936,
+      "top_overlap": 0.0,
+      "impact_captured": 0.362
+     }
+    }
+   },
+   "ttr_x_size": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.4004846664879196,
+      "top_overlap": 0.4,
+      "impact_captured": 0.6111180646640136
+     },
+     "all": {
+      "spearman": 0.4866166752714044,
+      "top_overlap": 0.43333333333333335,
+      "impact_captured": 0.6169532034931161
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.9120403780949782,
+      "top_overlap": 0.6363636363636364,
+      "impact_captured": 0.8371389212035031
+     },
+     "all": {
+      "spearman": 0.9211062993793745,
+      "top_overlap": 0.6166666666666667,
+      "impact_captured": 0.8394285712774074
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.48851016403969416,
+      "top_overlap": 0.18181818181818182,
+      "impact_captured": 0.4971832831127997
+     },
+     "all": {
+      "spearman": 0.5481846569768754,
+      "top_overlap": 0.13333333333333333,
+      "impact_captured": 0.5587777777777778
+     }
+    }
+   }
+  },
+  "learned": {
+   "gradient boosting (all features)": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.42794490001008567,
+      "top_overlap": 0.509090909090909,
+      "impact_captured": 0.7492581009083733
+     },
+     "all": {
+      "spearman": 0.597620604935896,
+      "top_overlap": 0.6833333333333333,
+      "impact_captured": 0.8057003825550959
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.8965198032845858,
+      "top_overlap": 0.6909090909090909,
+      "impact_captured": 0.8643696837212184
+     },
+     "all": {
+      "spearman": 0.9128888492283675,
+      "top_overlap": 0.7,
+      "impact_captured": 0.8780684811591212
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.5160487306809576,
+      "top_overlap": 0.509090909090909,
+      "impact_captured": 0.787632647713874
+     },
+     "all": {
+      "spearman": 0.6438900597464301,
+      "top_overlap": 0.6166666666666667,
+      "impact_captured": 0.9966666666666667
+     }
+    }
+   },
+   "bidirectional GNN (ensemble of 3)": {
+    "rei": {
+     "suppliers": {
+      "spearman": 0.4264009504704587,
+      "top_overlap": 0.43636363636363634,
+      "impact_captured": 0.5863804167354308
+     },
+     "all": {
+      "spearman": 0.5959644295901395,
+      "top_overlap": 0.5666666666666667,
+      "impact_captured": 0.6363406890548012
+     }
+    },
+    "spill": {
+     "suppliers": {
+      "spearman": 0.9056588251124775,
+      "top_overlap": 0.5454545454545454,
+      "impact_captured": 0.6806607921248556
+     },
+     "all": {
+      "spearman": 0.9162383029432659,
+      "top_overlap": 0.55,
+      "impact_captured": 0.698691627780674
+     }
+    },
+    "tts": {
+     "suppliers": {
+      "spearman": 0.530189003660729,
+      "top_overlap": 0.5272727272727272,
+      "impact_captured": 0.7556661862963449
+     },
+     "all": {
+      "spearman": 0.653405935538709,
+      "top_overlap": 0.6,
+      "impact_captured": 0.9983333333333333
+     }
+    }
+   }
+  },
+  "twin": {
+   "rei": {
+    "suppliers": {
+     "spearman": 0.6693917666436816,
+     "top_overlap": 0.6181818181818182,
+     "impact_captured": 0.6781813678156341
+    },
+    "all": {
+     "spearman": 0.8124163747307929,
+     "top_overlap": 0.75,
+     "impact_captured": 0.8322983402389654
+    }
+   },
+   "spill": {
+    "suppliers": {
+     "spearman": 0.9002454592562024,
+     "top_overlap": 0.7454545454545455,
+     "impact_captured": 0.828815800515355
+    },
+    "all": {
+     "spearman": 0.9038771971369425,
+     "top_overlap": 0.75,
+     "impact_captured": 0.8242327636136886
+    }
+   },
+   "tts": {
+    "suppliers": {
+     "spearman": 0.6155566411410095,
+     "top_overlap": 0.6545454545454545,
+     "impact_captured": 0.7281540678632255
+    },
+    "all": {
+     "spearman": 0.7633900422372497,
+     "top_overlap": 1.0,
+     "impact_captured": 1.0
+    }
+   }
+  },
+  "strategic": {
+   "base": {
+    "mean": {
+     "rei": 0.06793195855099936,
+     "spill": 0.00022581080640374522,
+     "fails": 0.0008333333333333334
+    },
+    "total_failures": 1.0,
+    "share_nodes_causing_failures": 0.0008333333333333334
+   },
+   "priority": {
+    "mean": {
+     "rei": 0.06972843070388962,
+     "spill": 0.00023346546610977518,
+     "fails": 0.0016666666666666668
+    },
+    "total_failures": 2.0,
+    "share_nodes_causing_failures": 0.0016666666666666668,
+    "rank_spearman_vs_base": {
+     "rei": 0.9801510279533295,
+     "spill": 0.9981705403962086
+    }
+   },
+   "concessions": {
+    "mean": {
+     "rei": 0.06793195855099936,
+     "spill": 0.00022581084118633097,
+     "fails": 0.0025
+    },
+    "total_failures": 3.0,
+    "share_nodes_causing_failures": 0.0016666666666666668,
+    "rank_spearman_vs_base": {
+     "rei": 1.0,
+     "spill": 0.9999849583228878
+    }
+   },
+   "pricing": {
+    "mean": {
+     "rei": 0.06793195855099936,
+     "spill": 0.00022581080640374522,
+     "fails": 0.0008333333333333334
+    },
+    "total_failures": 1.0,
+    "share_nodes_causing_failures": 0.0008333333333333334,
+    "rank_spearman_vs_base": {
+     "rei": 1.0,
+     "spill": 1.0
+    }
+   },
+   "all_strategic": {
+    "mean": {
+     "rei": 0.06972843070388962,
+     "spill": 0.00023346550089236093,
+     "fails": 0.0033333333333333335
+    },
+    "total_failures": 4.0,
+    "share_nodes_causing_failures": 0.0025,
+    "rank_spearman_vs_base": {
+     "rei": 0.9801510279533295,
+     "spill": 0.9981555681635889
+    }
+   }
+  },
+  "label_summary": {
+   "suppliers": {
+    "rei": {
+     "zero_share": 0.9,
+     "nonzero_or_finite_share": 0.1,
+     "q50": 0.0,
+     "q99": 0.959617690058035
+    },
+    "spill": {
+     "zero_share": 0.0,
+     "nonzero_or_finite_share": 1.0,
+     "q50": 1.0553517486775077e-05,
+     "q99": 0.00416258821448326
+    },
+    "tts": {
+     "zero_share": 0.0,
+     "nonzero_or_finite_share": 0.17272727272727273,
+     "q50": 150.0,
+     "q99": 150.0
+    }
+   },
+   "all": {
+    "rei": {
+     "zero_share": 0.825,
+     "nonzero_or_finite_share": 0.175,
+     "q50": 0.0,
+     "q99": 1.4830917630923723
+    },
+    "spill": {
+     "zero_share": 0.0,
+     "nonzero_or_finite_share": 1.0,
+     "q50": 1.4176042644732361e-05,
+     "q99": 0.003631627699650559
+    },
+    "tts": {
+     "zero_share": 0.07916666666666666,
+     "nonzero_or_finite_share": 0.2375,
+     "q50": 150.0,
+     "q99": 150.0
+    }
+   }
+  },
+  "spend_vs_impact_spearman": {
+   "rei": 0.37557480625473944,
+   "spill": 0.8866081016295354
+  },
+  "ttr_gt_tts_share_suppliers": 0.09272727272727273
+ }
+}
