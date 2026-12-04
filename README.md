@@ -1,25 +1,46 @@
-# Supply Chain Cascade Testbed: Graph Neural Networks vs. Direct-Exposure Baselines
+# Which suppliers are critical? Supply-chain stress testing with graph neural networks
 
-> **New: [v2](v2/README.md)** adds what this version left out. Damage now flows upstream as well as downstream, firms can go bankrupt (calibrated to measured contagion), suppliers behave strategically, and every firm gets a time-to-recover / time-to-survive stress test. v2 is also checked on real supply chains from 24 companies (Willems 2008). Some v1 conclusions change; v2 supersedes them.
+When one firm in a supply network goes down, who else gets hurt, and which suppliers should a risk team watch most closely? This project builds a supply-network simulator grounded in published research, stress-tests every firm the way Ford's risk team did (Simchi-Levi et al. 2015), and compares how well graph neural networks, practitioner rules of thumb and textbook network measures identify the critical firms, on synthetic networks and on real supply chains from 24 companies (Willems 2008).
+
+There are two versions in this repo:
+- **[v2](v2/README.md) (current):** damage flows both upstream and downstream, firms can go bankrupt (calibrated to measured contagion among Japanese firms), suppliers behave strategically, and every firm gets a time-to-recover / time-to-survive stress test. Validated on real company supply chains.
+- **[v1](#v1-the-original-cascade-experiment) (original):** a synthetic experiment on whether graph neural networks predict which firms a shock reaches better than direct-exposure scores. Kept below, unchanged.
+
+## v2 at a glance
+
+1. **Textbook network-centrality scores are poor and unstable guides to which suppliers are critical.** On real chains, betweenness, PageRank, closeness and eigenvector centrality have median rank correlations with the stress test between -0.19 and 0.54, and several flip sign depending on how much inventory the chain holds.
+2. **What matters is recovery time that inventory cannot cover, weighted by the sales at stake** (the logic of Ford's time-to-recover model). On real, single-sourced chains, that one-line formula ranks stages almost exactly like the full stress test. On networks with alternative suppliers it breaks down.
+3. **A graph neural network earns its place when risk depends on the shape of the chain.** Trained only on *other companies'* chains, a two-way GNN reaches median rank correlations of 0.72 to 0.98 on companies it has never seen, beats gradient boosting in 3 of 4 settings, and is the best method for time to survive (0.89 to 0.90, against 0.57 for the best network measure).
+4. **Spend does not predict risk, as Ford found.** A stage's cost is essentially unrelated to the damage its loss causes (median rank correlation -0.08 to 0.17).
+5. **Bankruptcy contagion runs both ways.** In a stressed economy, 45% of the bankruptcies a disruption triggers hit its suppliers and 49% hit its customers.
+6. **Strategic behaviour changes how many firms fail, not which firms are critical.** Serving key customers first raises bankruptcies by 20%; supplier concessions cut them by 15%.
+
+![Real supply chains](v2/figures/willems.png)
+
+**[Read the full v2 write-up →](v2/README.md)** It covers the simulator and the research each mechanism follows, the bankruptcy calibration, the synthetic and real-chain results, strategic behaviour, and limitations.
+
+---
+
+## v1: the original cascade experiment
 
 A synthetic experiment that asks one question: **when a shock hits a multi-tier supply network, can a graph neural network predict which entities lose capacity, including entities several tiers downstream, better than scoring approaches that only look at direct exposure?**
 
 Everything here is synthetic. There is no real trade, company, or government data. The results show that the approach can learn cascade structure and generalize to an unseen network. They do not show how well it would perform on real supply chains.
 
-## Findings at a glance
+### v1 findings at a glance
 
 1. **Graph models find indirect damage that direct-exposure scores miss.** On entities two or more hops from the shock, GAT reaches average precision of 0.44, against 0.04 for a direct-exposure "traffic light" score and 0.11 for gradient boosting on one-hop features.
 2. **The advantage survives realistic missing data.** Hiding links preferentially at deep tiers, or in a few opaque regions, costs the graph models at most 0.04 AP overall. They stay roughly 0.1 AP or more ahead of the best non-graph model. Indirect-effect AP falls the most when whole regions are opaque (0.44 to 0.37).
 3. **Ensembling gives better and better-calibrated probabilities.** A 5-model GAT ensemble improves AP (0.58 to 0.60) and expected calibration error (0.020 to 0.012) over a single model. Most models were already reasonably calibrated.
-4. **For deciding where to harden, simple heuristics are as good as the GNNs.** A plain count of downstream reach captures 66% to 86% of the benefit of an oracle ranking, and the GNN ensembles match it rather than beat it. A model that only sees one-hop information barely beats random. Multi-hop structure matters; learning on top of it did not add much for this decision.
+4. **For deciding where to harden, simple heuristics are as good as the GNNs.** *(v2 revisits this: on real company chains, a two-way GNN does beat the simple network measures; see above.)* A plain count of downstream reach captures 66% to 86% of the benefit of an oracle ranking, and the GNN ensembles match it rather than beat it. A model that only sees one-hop information barely beats random. Multi-hop structure matters; learning on top of it did not add much for this decision.
 
 ![Main comparison](figures/main_comparison.png)
 
-## Why this exists
+### Why this exists
 
 Tracing how a disruption propagates through nth-tier supplier dependencies is hard because the effects are indirect, delayed, and hidden by incomplete knowledge of who supplies whom. Simple scoring methods look at direct suppliers or at aggregate size. This testbed gives a controlled setting, with known ground truth, to compare those methods against graph learning.
 
-## Base results
+### Base results
 
 Trained on 360 shock scenarios from one network and tested on 120 scenarios from a **different network the models never saw**, with 70% of the true supply links observed. Mean ± standard deviation over 3 seeds. AP is average precision. Random guessing scores 0.07 on AP overall and 0.04 on indirect effects.
 
@@ -59,11 +80,11 @@ All methods land within 0.02 on rank correlation, so network structure does most
 
 Also note that GAT's lead over GraphSAGE is small, within what tuning could change. Treat the two as comparable.
 
-## Stress tests
+### Stress tests
 
 These experiments (`run_extensions.py`) address the main weaknesses of the base study. All use the same training and test protocol, 3 seeds, and 70% of links observed on average.
 
-### Missing links that are not random
+#### Missing links that are not random
 
 Real supply-chain data is not missing at random: sub-tier relationships are far less visible than tier-1 ones, and some regions are opaque. Two patterns were added, each rescaled so the average visibility is still 70%:
 
@@ -86,11 +107,11 @@ The graph models' lead holds under both patterns. The opaque-region case is the 
 
 ![Non-random hiding](figures/nonrandom_hiding.png)
 
-### Richer node features
+#### Richer node features
 
 Adding observed in-degree and out-degree and a noisy reading of each firm's inventory cover (true buffer plus measurement noise) changed little: GraphSAGE 0.56 to 0.59, GAT 0.59 to 0.58, gradient boosting unchanged at 0.45. All of those differences are within the seed-to-seed spread. In this simulator, network structure already carries most of the signal.
 
-### Calibration and ensembles
+#### Calibration and ensembles
 
 For decision use, a score is more useful when it behaves like a probability. Each GNN type was trained 5 times with different seeds and the predictions averaged. Brier score and expected calibration error (ECE, 10 bins) are computed over all non-shocked entities in the test scenarios. Mean ± standard deviation over 3 seeds:
 
@@ -106,7 +127,7 @@ Ensembling improves ranking quality and Brier score for both GNN types. Every mo
 
 ![Reliability diagrams](figures/calibration.png)
 
-### From prediction to decision
+#### From prediction to decision
 
 A supply-chain risk team has a limited budget to harden suppliers (dual-sourcing, safety stock). This experiment asks whether model-based criticality scores pick better targets than simple heuristics.
 
@@ -131,7 +152,7 @@ Reduction in end-use industries hit (%), mean ± standard deviation over 3 seeds
 
 **Reading.** Heuristics that use the multi-hop structure of the observed network and the GNN ensembles are statistically tied, and all of them leave a clear gap to the oracle. The gradient-boosting model, which sees only one-hop information, is barely better than random: where the damage goes depends on multi-hop structure. For this particular decision, the learned models did not beat a reachability count, which is the same conclusion as the single-point-of-failure ranking above. This is a ranking-and-budget heuristic, not a trained policy.
 
-## How the simulator works
+### How the simulator works
 
 `scsim.py` builds a five-tier network of 1,500 entities (tier 0 is end-use industries, tier 4 is raw and upstream inputs) with 6 sectors and 8 regions.
 
@@ -141,7 +162,7 @@ Reduction in end-use industries hit (%), mean ± standard deviation over 3 seeds
 - **Partial observation.** The models see only a subset of the true links (default 70%, hidden at random). Two non-random patterns are also available (`hide_mode='tier'` and `'region'`), which stand in for opaque real-world topology.
 - **Label.** An entity is positive if it loses at least 25% of capacity and was not directly shocked.
 
-## Models compared
+### Models compared
 
 | Model | What it sees |
 | --- | --- |
@@ -153,7 +174,7 @@ Reduction in end-use industries hit (%), mean ± standard deviation over 3 seeds
 
 All models are evaluated with average precision and AUROC. Average precision is the main metric because only about 7% of entities are positive.
 
-## Reproduce
+### Reproduce
 
 Python 3.10 or newer. A CPU is enough.
 
@@ -186,7 +207,7 @@ python make_figures.py
 
 Tested with Python 3.13, PyTorch 2.14, PyTorch Geometric 2.8, scikit-learn 1.9, NumPy 2.5, SciPy 1.18. If PyTorch Geometric fails to install, see its [installation guide](https://pytorch-geometric.readthedocs.io/en/latest/install/installation.html).
 
-## Files
+### Files
 
 | File | Purpose |
 | --- | --- |
@@ -199,7 +220,7 @@ Tested with Python 3.13, PyTorch 2.14, PyTorch Geometric 2.8, scikit-learn 1.9, 
 | `tests/test_simulator.py` | Simulator invariants: no shock means no loss, losses stay downstream, monotonicity, reproducibility, hiding modes |
 | `results.json`, `results_extensions.json` | Raw results from the full runs |
 
-## Limitations
+### Limitations
 
 - **The simulator defines the cascade.** The models learn the simulator's rules. The results show feasibility and relative comparisons, not real-world accuracy. This is the main limitation and none of the experiments here remove it.
 - **Small scale.** 1,500 entities and 3 seeds. Standard deviations are reported, but the single-point-of-failure comparison, the GAT versus GraphSAGE gap, the GNN-versus-heuristic comparison in the decision experiment, and the calibration differences are within noise.
@@ -208,13 +229,15 @@ Tested with Python 3.13, PyTorch 2.14, PyTorch Geometric 2.8, scikit-learn 1.9, 
 - **Uncertainty.** Ensembles give better-calibrated probabilities, but I did not establish a reliable way to flag individual predictions as unreliable.
 - **Decision layer.** It ranks suppliers and spends a fixed hardening budget. It is not a trained policy, and the hardening effect (80% shock absorption) is an assumption.
 
-## Possible extensions
+### Possible extensions
 
 - Link prediction for hidden edges, trained jointly with the cascade model.
 - Combining the learned model with a structural or symbolic layer so predictions respect known constraints and can be explained along specific supply paths.
 - A trained policy (for example reinforcement learning) that chooses buffer or sourcing actions in the simulator, with the reachability heuristic above as the baseline it must beat.
 - Uncertainty that identifies individual unreliable predictions (conformal prediction, for example).
-- Validation on a real or semi-real network.
+- Validation on a real or semi-real network. *(Done in [v2](v2/README.md#real-chain-validation-willems-2008), on 32 real company supply chains.)*
+
+---
 
 ## Development note
 
