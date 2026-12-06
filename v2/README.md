@@ -16,7 +16,7 @@ Each node is stress-tested the way Ford's risk team did it (Simchi-Levi et al. 2
    - **Real chains:** every input has a single source in these chains. There, the one-line formula *(TTR minus the inventory cover downstream) × the end-customer sales that depend on the stage* reproduces the stress-test ranking almost exactly (median rank correlation 1.00 in every setting; worst single chain 0.80). This holds nearly by construction, so it confirms the simulator behaves as the theory says rather than proving anything new.
    - **Synthetic networks:** these have alternative suppliers, surge capacity and 30% of links unmapped, and the same formula falls to 0.37. There a cruder rule, *recovery time × size*, does better (0.56 of the top-5% damage to end customers, 0.85 of network-wide damage).
 3. **A graph neural network earns its place when the risk depends on the shape of the chain.**
-   - **Real chains:** a two-way graph neural network trained on *other companies'* chains reaches a median rank correlation of 0.72 to 0.98 on unseen companies. It was never given the inventory-cover formula. It beats gradient boosting in 3 of 4 settings, and it is the best method for time to survive (0.89 to 0.90, against 0.57 for the best network measure).
+   - **Real chains:** a two-way graph neural network trained on *other companies'* chains matches the stress test's ranking on unseen companies with a median rank correlation of 0.72 to 0.98. It was never given the inventory-cover formula. It beats gradient boosting in 3 of 4 settings, and it is the best method for time to survive (0.89 to 0.90, against 0.57 for the best network measure).
    - **Synthetic networks:** gradient boosting is as good as or better than the graph network (0.69 against 0.52 of the top-5% damage). Neither beats rerunning the stress test on a map with 30% of links missing (0.74).
 4. **Damage is concentrated, and spend does not predict it, as Ford found.**
    - **Synthetic networks:** about 90% of suppliers cost end customers nothing when taken offline for their recovery time.
@@ -120,7 +120,7 @@ The calibration is coarse. At s = 0.25 the model's failure rate rests on a singl
   - TTR × size;
   - TTR × end-use value reached;
   - *uncovered TTR × value at stake*, which is TTR minus the shortest downstream inventory cover, times the end-use sales downstream.
-- **Learned models:** gradient boosting on attributes plus all measures, and a GraphSAGE network passing messages in both directions (ensemble of 3).
+- **Learned models:** gradient boosting on attributes plus all measures, and a GraphSAGE network passing messages in both directions (ensemble of 3). Graph attention was also tested and did not do better ([see below](#does-the-gnn-architecture-matter)).
 - **The digital twin:** the same stress test run on the 70%-mapped network with the true parameters.
 
 Learned models train on 5 other networks (600 labelled firms each) and are tested on an unseen one. Scores are for the 1,100 suppliers in each test network, as the mean of 3.
@@ -210,8 +210,43 @@ Each chain is one company, so only the operational layer applies: no inter-firm 
   - **Damage barely tracks cost:** the median rank correlation between a stage's cost and the damage its loss causes is -0.08 to 0.17.
   - **Zero-impact stages are common:** the median share of non-demand stages with zero impact is 36% in the base setting, ranging from 0% (5 days of inventory) to 76% (20 days). Ford's finding for its own network was 61%.
 
+## Does the GNN architecture matter?
+
+v1 found graph attention (GAT) slightly ahead of GraphSAGE, so it was worth checking whether attention, which can learn to weight one critical neighbour above the rest, would do better here. I retrained the GNN three ways with everything else held fixed: features, folds, seeds, epochs, optimizer, the ensemble of 3 and two-way messages. Only the message-passing layer changes. The three models have about the same number of parameters (72k to 74k).
+
+- **GraphSAGE, mean** (the headline model): averages messages from neighbours.
+- **GraphSAGE, max:** takes the strongest message from neighbours.
+- **GATv2, 4 heads:** learns a weight for each neighbour.
+
+The GraphSAGE (mean) runs reproduce the headline numbers exactly.
+
+**Real chains (32 chains, 24 companies; upstream stages; median rank correlation with the stress test):**
+
+| | Base | Low inventory | High inventory | TTR from stage time | Time to survive (range) |
+|---|---|---|---|---|---|
+| GraphSAGE, mean | 0.90 | 0.98 | 0.74 | 0.72 | 0.89 to 0.90 |
+| GraphSAGE, max | 0.93 | 0.97 | 0.75 | 0.75 | 0.90 to 0.91 |
+| GATv2 | 0.92 | 0.97 | 0.75 | 0.57 | 0.86 to 0.90 |
+
+**Synthetic networks (suppliers, mean of 3 test networks; share of impact captured by the top 5% / rank correlation):**
+
+| | Sales lost | Output lost by others | Time to survive |
+|---|---|---|---|
+| GraphSAGE, mean | **0.52** / **0.40** | **0.70** / **0.91** | **0.71** / **0.51** |
+| GraphSAGE, max | 0.44 / 0.39 | **0.70** / 0.90 | **0.71** / 0.50 |
+| GATv2 | 0.45 / 0.37 | 0.57 / 0.85 | 0.67 / 0.49 |
+
+**What this shows.**
+
+- **Attention does not help here.** GATv2 ties GraphSAGE on three of the four real-chain settings, drops to 0.57 when recovery times follow stage processing times, and is behind on every synthetic target.
+- **Mean and max GraphSAGE are a near tie.** Max is slightly ahead on the real chains (0.85 against 0.84 averaged over settings), and mean is clearly ahead on sales lost in the synthetic networks (0.52 against 0.44). The headline results keep the mean version, chosen before this test. Picking the winner after the fact would overfit to the test.
+- **Why attention has little to work with on the real chains:** 90% of stages have at most one supplier and 72% at most one customer. With a single neighbour, attention puts all the weight on it and acts like plain message passing.
+- **Caveat:** GATv2 used the training settings already chosen for GraphSAGE (learning rate, epochs, no attention dropout). It was not tuned separately.
+- **The findings do not depend on the architecture.** All three GNNs beat every network-centrality measure in every setting.
+
 ## Limitations
 
+- **Every disruption here is simulated.** The models are scored on how well they reproduce the stress test (8,105 simulated stage outages per setting on the real chains), not on the outcomes of real disruptions, which are rarely recorded at the level of individual stages. Ford's TTR model is likewise a model of the network, not a record of past events.
 - **The synthetic networks are synthetic.** They follow published distributions but are not a real economy. The rankings of methods could change on real firm networks with real attributes.
 - **The Willems chains are real structure, not real disruption parameters.**
   - **What is real and what is assumed:** Willems publishes topology, stage costs, processing times and demand. Inventory cover and recovery times are assumptions here and are varied as a sensitivity.
@@ -242,6 +277,7 @@ CASH_SCALE=1.0 SKIP_TWIN=1 OUT_DIR=results_stressed python criticality.py labels
 CASH_SCALE=1.0 OUT_DIR=results_stressed python evaluate.py   # -> results_stressed/strategic.json
 CASH_SCALE=1.0 OUT_DIR=results_stressed python failure_direction.py   # -> results_stressed/failure_direction.json
 python willems_exp.py labels && python willems_exp.py evaluate   # -> results/willems.json
+python arch_compare.py features && python arch_compare.py run    # GNN architectures -> results/arch_compare.json (about 4 hours on 2 cores)
 python make_figures_v2.py
 ```
 

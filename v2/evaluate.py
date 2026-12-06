@@ -50,12 +50,26 @@ def risk_order(t, y):
 
 
 # ------------------------------------------------------------------ GNN with messages in both directions
+def make_conv(conv, hid):
+    """One message-passing layer. 'sage': GraphSAGE, mean over neighbours (the default used for the
+    headline results); 'sage_max': GraphSAGE, max over neighbours; 'gatv2': graph attention (GATv2,
+    4 heads), which can learn to weight one critical neighbour above the rest."""
+    if conv == 'sage':
+        return SAGEConv(hid, hid)
+    if conv == 'sage_max':
+        return SAGEConv(hid, hid, aggr='max')
+    if conv == 'gatv2':
+        from torch_geometric.nn import GATv2Conv
+        return GATv2Conv(hid, hid // 4, heads=4, add_self_loops=False)
+    raise ValueError(conv)
+
+
 class BiGNN(nn.Module):
-    def __init__(self, fin, hid=64, L=4, n_out=len(TARGETS)):
+    def __init__(self, fin, hid=64, L=4, n_out=len(TARGETS), conv='sage'):
         super().__init__()
         self.inp = nn.Linear(fin, hid)
-        self.fwd = nn.ModuleList([SAGEConv(hid, hid) for _ in range(L)])   # supplier -> buyer
-        self.rev = nn.ModuleList([SAGEConv(hid, hid) for _ in range(L)])   # buyer -> supplier
+        self.fwd = nn.ModuleList([make_conv(conv, hid) for _ in range(L)])   # supplier -> buyer
+        self.rev = nn.ModuleList([make_conv(conv, hid) for _ in range(L)])   # buyer -> supplier
         self.norm = nn.ModuleList([nn.LayerNorm(hid) for _ in range(L)])
         self.out = nn.Sequential(nn.Linear(hid, hid), nn.ReLU(), nn.Linear(hid, n_out))
 
@@ -74,11 +88,11 @@ def stack(items):
             torch.tensor(np.concatenate(ys), dtype=torch.float32), torch.tensor(np.concatenate(ms)))
 
 
-def train_gnn(train, val, seed, epochs=300):
+def train_gnn(train, val, seed, epochs=300, conv='sage'):
     torch.manual_seed(seed)
     x, ei, y, m = stack(train); xv, eiv, yv, mv = stack([val])
     mu, sd = y[m].mean(0), y[m].std(0) + 1e-6
-    model = BiGNN(x.shape[1]); opt = torch.optim.Adam(model.parameters(), 3e-3, weight_decay=1e-5)
+    model = BiGNN(x.shape[1], conv=conv); opt = torch.optim.Adam(model.parameters(), 3e-3, weight_decay=1e-5)
     best, state = -9, None
     for ep in range(epochs):
         model.train()
